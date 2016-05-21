@@ -4,6 +4,6 @@ The diagram shown below is from [issue 4](https://github.com/dankelley/plan/issu
 
 ![](https://cloud.githubusercontent.com/assets/14862665/10149009/c141a40c-65eb-11e5-96ec-1285bc11d2a3.jpg)
 
-**Diagram 2** from issue ?
+**Diagram 2** from [issue 9](https://github.com/dankelley/plan/issue/9)
 
 ![](https://github.com/dankelley/plan/files/268921/SampleGantt.pdf)
